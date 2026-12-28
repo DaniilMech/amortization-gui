@@ -16,7 +16,7 @@ class MainWindow(QMainWindow):
         tabs.currentChanged.connect(lambda i: chart._reload_years())
         self.setCentralWidget(tabs)
 
-        self.name_label = QLabel('Разработчик: Мечетнов Д.И.')
+        self.name_label = QLabel('Разработчик: Мечетнов Д.Г.')
         self.name_label.setAlignment(Qt.AlignCenter)
         self.statusBar().addPermanentWidget(self.name_label)
 
